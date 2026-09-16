@@ -1,0 +1,264 @@
+.dental-header {
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: calc(100% - 70px);
+  max-width: 1400px;
+  height: 70px;
+  padding: 0 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 40px;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  z-index: 9999;
+
+  box-shadow: 0 15px 45px rgba(0, 20, 60, 0.2);
+
+  transition:
+    top 0.45s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+
+/* SCROLLED HEADER */
+
+.dental-header.is-scrolled {
+  position: fixed;
+  top: 22px;
+
+  background: rgba(8, 43, 81, 0.88);
+
+  box-shadow:
+    0 12px 35px rgba(0, 20, 60, 0.28);
+}
+
+
+/* LOGO */
+
+.dental-logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+
+  letter-spacing: 2.5px;
+  white-space: nowrap;
+}
+
+.dental-logo span {
+  color: #6bccef;
+  font-size: 12px;
+  transform: translateY(-1px);
+}
+
+
+/* NAVIGATION */
+
+.dental-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.dental-nav a {
+  position: relative;
+
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.dental-nav a::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+
+  width: 0;
+  height: 1px;
+
+  background: #6bccef;
+
+  transition: width 0.3s ease;
+}
+
+.dental-nav a:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.dental-nav a:hover::after {
+  width: 100%;
+}
+
+
+/* BOOK APPOINTMENT */
+
+.dental-header-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 13px 20px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #6bccef;
+  color: #062b50;
+
+  text-decoration: none;
+
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+
+  letter-spacing: 0.1px;
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.dental-header-btn:hover {
+  transform: translateY(-3px);
+
+  background: #ffffff;
+
+  box-shadow:
+    0 10px 30px rgba(255, 255, 255, 0.18);
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.dental-mobile-menu {
+  display: none;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+
+  .dental-header {
+    width: calc(100% - 40px);
+    padding-left: 20px;
+  }
+
+  .dental-nav {
+    gap: 20px;
+  }
+
+  .dental-nav a {
+    font-size: 11px;
+  }
+
+  .dental-header-btn {
+    padding: 12px 15px;
+    font-size: 11px;
+  }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+
+  .dental-header {
+    top: 15px;
+
+    width: calc(100% - 28px);
+
+    min-height: 60px;
+    height: auto;
+
+    padding: 10px 14px 10px 18px;
+
+    border-radius: 14px;
+  }
+
+  .dental-logo {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  .dental-nav {
+    display: none;
+  }
+
+  .dental-header-btn {
+    display: none;
+  }
+
+  .dental-mobile-menu {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+
+    color: #ffffff;
+
+    font-size: 26px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    padding: 5px;
+  }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 420px) {
+
+  .dental-header {
+    width: calc(100% - 20px);
+    padding-left: 14px;
+  }
+
+  .dental-logo {
+    font-size: 17px;
+  }
+
+  .dental-mobile-menu {
+    font-size: 24px;
+  }
+
+}

@@ -1,0 +1,851 @@
+/* =========================================
+   CTA — LIGHT PREMIUM DENTAL
+========================================= */
+
+.cta-section {
+  position: relative;
+  width: 100%;
+  min-height: 850px;
+
+  padding: 80px 7vw 120px;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   BACKGROUND GRID
+========================================= */
+
+.cta-bg-grid {
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(7, 29, 47, 0.025) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(7, 29, 47, 0.025) 1px,
+      transparent 1px
+    );
+
+  background-size: 74px 74px;
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   SOFT DECORATIVE ORBS
+========================================= */
+
+.cta-orb {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.cta-orb-one {
+  width: 180px;
+  height: 180px;
+
+  top: 70px;
+  left: 48%;
+
+  background: rgba(107, 204, 239, 0.10);
+
+  filter: blur(3px);
+}
+
+.cta-orb-two {
+  width: 100px;
+  height: 100px;
+
+  top: 140px;
+  left: 51%;
+
+  background: rgba(22, 184, 206, 0.07);
+
+  filter: blur(2px);
+
+  animation: ctaFloat 6s ease-in-out infinite;
+}
+
+@keyframes ctaFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+
+/* =========================================
+   MAIN WRAPPER
+========================================= */
+
+.cta-wrapper {
+  position: relative;
+
+  z-index: 5;
+
+  width: 100%;
+  max-width: 1450px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.92fr)
+    minmax(520px, 1.08fr);
+
+  gap: 80px;
+
+  align-items: center;
+}
+
+
+/* =========================================
+   LEFT
+========================================= */
+
+.cta-left {
+  position: relative;
+
+  z-index: 5;
+}
+
+
+/* =========================================
+   EYEBROW
+========================================= */
+
+.cta-eyebrow {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  margin-bottom: 42px;
+
+  color: #1684d8;
+
+  font-family: sans-serif;
+
+  font-size: 25px;
+
+  font-weight: 700;
+
+  letter-spacing: 3.5px;
+}
+
+.cta-eyebrow span {
+ display: none;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.cta-left h2 {
+  margin: 0;
+
+  max-width: 720px;
+
+  color: #071d2f;
+
+  font-family: sans-serif;
+
+  font-size: clamp(58px, 6.5vw, 92px);
+
+  line-height: 0.94;
+
+  font-weight: 400;
+
+  letter-spacing: -5px;
+}
+
+.cta-left h2 em {
+  color: #1684d8;
+
+  font-style: italic;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.cta-description {
+  max-width: 700px;
+
+  margin: 48px 0 0;
+
+  color: #687d89;
+
+  font-family: sans-serif;
+
+  font-size: 18px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.cta-benefits {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 21px;
+
+  margin-top: 48px;
+}
+
+.cta-benefit {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+}
+
+.cta-benefit-icon {
+  width: 49px;
+  height: 49px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(22, 184, 206, 0.28);
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  color: #16b8ce;
+
+  font-size: 17px;
+
+  box-shadow:
+    0 8px 25px rgba(7, 29, 47, 0.05);
+}
+
+.cta-benefit h4 {
+  margin: 0 0 6px;
+
+  color: #173246;
+
+  font-family: sans-serif;
+
+  font-size: clamp(18px, 1.4vw, 22px);
+
+  font-weight: 700;
+}
+
+.cta-benefit p {
+  margin: 0;
+
+  color: #687d89;
+
+  font-family: sans-serif;
+
+  font-size: clamp(14px, 1vw, 17px);
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   PHONE
+========================================= */
+
+.cta-phone {
+  margin-top: 48px;
+
+  color: #8797a0;
+
+  font-family: sans-serif;
+
+  font-size: 12px;
+}
+
+.cta-phone strong {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-left: 14px;
+
+  padding: 12px 20px;
+
+  border-radius: 10px;
+
+  background: #1684d8;
+
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.cta-phone strong:hover {
+  background: #126fba;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(22, 132, 216, 0.18);
+}
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.cta-form-card {
+  position: relative;
+
+  padding: 44px 48px 38px;
+
+  border: 1px solid rgba(7, 29, 47, 0.10);
+
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.78);
+
+  backdrop-filter: blur(22px);
+
+  -webkit-backdrop-filter: blur(22px);
+
+  box-shadow:
+    0 30px 80px rgba(7, 29, 47, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   FORM GLOW
+========================================= */
+
+.cta-form-glow {
+  position: absolute;
+
+  width: 240px;
+  height: 240px;
+
+  top: -120px;
+  right: -80px;
+
+  border-radius: 50%;
+
+  background: rgba(107, 204, 239, 0.13);
+
+  filter: blur(25px);
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   FORM HEADING
+========================================= */
+
+.cta-form-eyebrow {
+  position: relative;
+
+  margin: 0 0 14px;
+
+  color: #16a9c0;
+
+  font-family: sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+.cta-form-card h3 {
+  position: relative;
+
+  margin: 0 0 34px;
+
+  color: #071d2f;
+
+  font-family: sans-serif;
+
+  font-size: clamp(34px, 3.4vw, 48px);
+
+  line-height: 0.98;
+
+  font-weight: 400;
+
+  letter-spacing: -2px;
+}
+
+.cta-form-card h3 em {
+  color: #1684d8;
+
+  font-style: italic;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.cta-form {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 19px;
+}
+
+.cta-field {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.cta-full {
+  grid-column: span 2;
+}
+
+.cta-field label {
+  color: #687b86;
+
+  font-family: sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.cta-field input,
+.cta-field select,
+.cta-field textarea {
+  width: 100%;
+
+  padding: 15px 16px;
+
+  border: 1px solid rgba(7, 29, 47, 0.09);
+
+  border-radius: 13px;
+
+  outline: none;
+
+  background: #edf5f7;
+
+  color: #173246;
+
+  font-family: inherit;
+
+  font-size: 12px;
+
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.cta-field input::placeholder,
+.cta-field textarea::placeholder {
+  color: #9aa9b1;
+}
+
+.cta-field select {
+  color: #627782;
+}
+
+.cta-field select option {
+  background: #ffffff;
+
+  color: #173246;
+}
+
+.cta-field textarea {
+  min-height: 98px;
+
+  resize: vertical;
+}
+
+.cta-field input:focus,
+.cta-field select:focus,
+.cta-field textarea:focus {
+  border-color: rgba(22, 184, 206, 0.45);
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(22, 184, 206, 0.07);
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.cta-submit {
+  grid-column: span 2;
+
+  width: 100%;
+
+  min-height: 63px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-top: 4px;
+
+  padding: 7px 7px 7px 23px;
+
+  border: none;
+
+  border-radius: 15px;
+
+  background: #1684d8;
+
+  color: #ffffff;
+
+  font-family: sans-serif;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.cta-submit b {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: rgba(6, 43, 80, 0.10);
+
+  font-size: 21px;
+
+  font-weight: 400;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.cta-submit:hover {
+  transform: translateY(-2px);
+
+  background: #126fba;
+
+  box-shadow:
+    0 15px 35px rgba(22, 132, 216, 0.20);
+}
+
+.cta-submit:hover b {
+  transform: translateX(4px);
+}
+
+
+/* =========================================
+   PRIVACY
+========================================= */
+
+.cta-privacy {
+  margin: 17px 0 0;
+
+  text-align: center;
+
+  color: #7d8d96;
+
+  font-family: sans-serif;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+/* =========================================
+   SUCCESS
+========================================= */
+
+.cta-success {
+  min-height: 580px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+}
+
+.cta-success-icon {
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 25px;
+
+  border: 1px solid rgba(22, 184, 206, 0.25);
+
+  border-radius: 50%;
+
+  background: rgba(22, 184, 206, 0.08);
+
+  color: #16b8ce;
+
+  font-size: 28px;
+}
+
+.cta-success > p:last-of-type {
+  max-width: 390px;
+
+  color: #7d8d96;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+.cta-again {
+  margin-top: 25px;
+
+  padding: 13px 20px;
+
+  border: 1px solid rgba(22, 184, 206, 0.3);
+
+  border-radius: 10px;
+
+  background: transparent;
+
+  color: #16a9c0;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   BOTTOM LINE
+========================================= */
+
+.cta-bottom-line {
+  position: relative;
+
+  z-index: 5;
+
+  max-width: 1450px;
+
+  margin: 100px auto 0;
+
+  padding-top: 25px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 18px;
+
+  color: rgba(7, 29, 47, 0.30);
+
+  font-size: 18px;
+
+  letter-spacing: 2px;
+
+  font-weight: 700;
+}
+
+.cta-bottom-line i {
+  width: 3px;
+  height: 3px;
+
+  border-radius: 50%;
+
+  background: rgba(22, 184, 206, 0.45);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+  .cta-section {
+    padding: 120px 5vw 100px;
+  }
+
+  .cta-wrapper {
+    grid-template-columns: 1fr;
+
+    gap: 65px;
+  }
+
+  .cta-form-card {
+    max-width: 850px;
+
+    width: 100%;
+
+    margin: 0 auto;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .cta-section {
+    min-height: auto;
+
+    padding: 90px 18px 80px;
+  }
+
+  .cta-wrapper {
+    gap: 50px;
+  }
+
+  .cta-eyebrow {
+    margin-bottom: 30px;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+  }
+
+  .cta-left h2 {
+    font-size: 51px;
+
+    letter-spacing: -3px;
+  }
+
+  .cta-description {
+    margin-top: 32px;
+
+    font-size: 14px;
+  }
+
+  .cta-benefits {
+    margin-top: 35px;
+  }
+
+  .cta-form-card {
+    padding: 30px 20px 25px;
+
+    border-radius: 23px;
+  }
+
+  .cta-form-card h3 {
+    margin-bottom: 28px;
+
+    font-size: 37px;
+  }
+
+  .cta-form {
+    grid-template-columns: 1fr;
+
+    gap: 16px;
+  }
+
+  .cta-full,
+  .cta-submit {
+    grid-column: span 1;
+  }
+
+  .cta-bottom-line {
+    margin-top: 65px;
+
+    flex-wrap: wrap;
+
+    gap: 9px;
+
+    font-size: 7px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+  .cta-section {
+    padding: 75px 15px 65px;
+  }
+
+  .cta-left h2 {
+    font-size: 44px;
+  }
+
+  .cta-form-card {
+    padding: 25px 16px 22px;
+  }
+
+  .cta-form-card h3 {
+    font-size: 32px;
+  }
+
+  .cta-phone strong {
+    display: block;
+
+    margin: 7px 0 0;
+  }
+}

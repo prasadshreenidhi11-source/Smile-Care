@@ -1,0 +1,61 @@
+.dental-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 24px 0;
+
+  background: #082b51;
+  color: #ffffff;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+
+  animation: dentalMarquee 22s linear infinite;
+}
+
+.marquee-track span {
+  margin: 0 28px;
+
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  white-space: nowrap;
+}
+
+.marquee-track i {
+  color: #1684d8;
+  font-size: 14px;
+  font-style: normal;
+}
+
+@keyframes dentalMarquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 700px) {
+  .dental-marquee {
+    padding: 18px 0;
+  }
+
+  .marquee-track span {
+    margin: 0 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .marquee-track i {
+    font-size: 11px;
+  }
+}

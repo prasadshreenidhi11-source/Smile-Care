@@ -1,0 +1,295 @@
+/* =========================================
+   REVIEWS SECTION
+========================================= */
+
+.reviews-section {
+  width: 100%;
+  padding: 120px 0 130px;
+  background: #ffffff;
+  color: #111;
+  overflow: hidden;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.reviews-heading {
+  width: min(900px, 90%);
+  margin: 0 auto 70px;
+  text-align: center;
+}
+
+.reviews-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+
+  color: #1684d8;
+
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: 2.8px;
+}
+
+.reviews-heading h2 {
+  margin: 0;
+
+  font-family: sans-serif;
+  font-size: clamp(55px, 6vw, 88px);
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: -3px;
+}
+
+.reviews-heading h2 em {
+  color: #1684d8;
+  font-style: italic;
+}
+
+.reviews-heading p {
+  max-width: 650px;
+  margin: 25px auto 0;
+
+  color: #777;
+
+  font-size: clamp(16px, 1.15vw, 19px);
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   MARQUEE
+========================================= */
+
+.reviews-marquee {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 18px;
+}
+
+
+/* =========================================
+   TRACK
+========================================= */
+
+.reviews-track {
+  display: flex;
+  width: max-content;
+  gap: 18px;
+
+  will-change: transform;
+}
+
+
+/* LEFT */
+
+.reviews-left {
+  animation: reviewsMoveLeft 32s linear infinite;
+}
+
+
+/* RIGHT */
+
+.reviews-right {
+  animation: reviewsMoveRight 32s linear infinite;
+}
+
+
+/* =========================================
+   REVIEW CARD
+========================================= */
+
+.review-card {
+  width: 350px;
+  min-height: 220px;
+
+  flex-shrink: 0;
+
+  padding: 25px;
+
+  border: 1px solid #deded9;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.04);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-8px);
+
+  border-color: #16b8ce;
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================
+   STARS
+========================================= */
+
+.review-stars {
+  color: #f2ad32;
+
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+
+/* =========================================
+   REVIEW TEXT
+========================================= */
+
+.review-text {
+  min-height: 82px;
+
+  margin: 17px 0 22px;
+
+  color: #555;
+
+  font-family: sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+
+/* =========================================
+   PERSON
+========================================= */
+
+.review-person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding-top: 16px;
+
+  border-top: 1px solid #e5e5e0;
+}
+
+.review-person img {
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+}
+
+.review-person h4 {
+  margin: 0 0 4px;
+
+  color: #222;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review-person span {
+  color: #999;
+
+  font-size: 10px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes reviewsMoveLeft {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+@keyframes reviewsMoveRight {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+
+/* =========================================
+   PAUSE ON HOVER
+========================================= */
+
+.reviews-marquee:hover .reviews-track {
+  animation-play-state: paused;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .reviews-section {
+    padding: 90px 0 100px;
+  }
+
+  .reviews-heading {
+    margin-bottom: 55px;
+  }
+
+  .review-card {
+    width: 320px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .reviews-section {
+    padding: 80px 0 90px;
+  }
+
+  .reviews-heading {
+    width: 88%;
+    margin-bottom: 45px;
+  }
+
+  .reviews-heading h2 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .reviews-heading p {
+    font-size: 13px;
+  }
+
+  .review-card {
+    width: 285px;
+    min-height: 215px;
+    padding: 21px;
+  }
+
+  .review-text {
+    font-size: 14px;
+  }
+
+}

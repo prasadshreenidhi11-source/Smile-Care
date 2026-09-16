@@ -1,0 +1,61 @@
+/* ================================
+   GLOBAL RESET
+================================ */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #f6f3e8;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ================================
+   SECTION FLOW
+================================ */
+
+section {
+  width: 100%;
+  margin: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Prevent box-like gaps between sections */
+section + section {
+  margin-top: 0;
+}
+
+/* ================================
+   SMOOTH SECTION TRANSITIONS
+================================ */
+
+.services-section,
+.blog-section,
+.about-section,
+.mission-section,
+.results-section,
+.reviews-section,
+.footer-section {
+  border-radius: 0;
+}

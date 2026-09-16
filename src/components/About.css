@@ -1,0 +1,693 @@
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about-section {
+  position: relative;
+  width: 100%;
+
+  padding: 150px 7vw 130px;
+
+  background: #ffffff;
+  color: #111;
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   MAIN CENTERED HEADING
+========================================= */
+
+.about-heading {
+  width: 100%;
+  max-width: 1100px;
+
+  margin: 0 auto 85px;
+
+  text-align: center;
+}
+
+
+/* ABOUT DENTIA */
+
+.about-heading .about-eyebrow {
+  display: block;
+
+  margin: 0 0 24px;
+
+  color: #1684d8;
+
+  font-family: sans-serif;
+
+  font-size: 25px;
+  font-weight: 600;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+}
+
+
+/* MAIN HEADING */
+
+.about-heading h2 {
+  margin: 0;
+
+  color: #111;
+
+  font-family: sans-serif;
+
+  font-size: clamp(55px, 6vw, 88px);
+
+  line-height: 0.98;
+
+  font-weight: 400;
+
+  letter-spacing: -4px;
+}
+
+
+/* BLUE ITALIC PART */
+
+.about-heading h2 em {
+  color: #1684d8;
+
+  font-style: italic;
+}
+
+
+/* =========================================
+   CONTENT + IMAGE GRID
+========================================= */
+
+.about-container {
+  width: 100%;
+  max-width: 1450px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 0.9fr 1.1fr;
+
+  gap: 100px;
+
+  align-items: center;
+}
+
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.about-content {
+  max-width: 600px;
+}
+
+
+/* PARAGRAPHS */
+
+.about-description {
+  max-width: 540px;
+
+  margin: 0 0 22px;
+
+  color: #666;
+
+  font-family: sans-serif;
+
+  font-size: clamp(16px, 1.15vw, 19px);
+
+  font-weight: 400;
+
+  line-height: 1.75;
+}
+
+
+.about-description.secondary {
+  color: #888;
+}
+
+
+/* =========================================
+   HIGHLIGHTS
+========================================= */
+
+.about-highlights {
+  margin-top: 38px;
+
+  border-top: 1px solid #deded9;
+}
+
+
+.about-highlight {
+  display: flex;
+
+  gap: 20px;
+
+  padding: 20px 0;
+
+  border-bottom: 1px solid #deded9;
+
+  transition:
+    padding-left 0.3s ease,
+    background 0.3s ease;
+}
+
+
+.about-highlight:hover {
+  padding-left: 10px;
+}
+
+
+/* 01 / 02 / 03 */
+
+.highlight-number {
+  flex-shrink: 0;
+
+  color: #000000;
+
+  font-family: sans-serif;
+
+  font-size: 15px;
+
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+
+/* HIGHLIGHT TITLE */
+
+.about-highlight h4 {
+  margin: 0 0 7px;
+
+  color: #1684d8;
+
+  font-family: sans-serif;
+
+  font-size: clamp(19px, 1.4vw, 24px);
+
+  font-weight: 500;
+
+  line-height: 1.2;
+}
+
+
+/* HIGHLIGHT DESCRIPTION */
+
+.about-highlight p {
+  margin: 0;
+
+  color: #888;
+
+  font-family: sans-serif;
+
+  font-size: clamp(14px, 1vw, 17px);
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.about-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  margin-top: 35px;
+
+  padding: 18px 22px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background: #1684d8;
+
+  color: #fff;
+
+  font-family: sans-serif;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.4px;
+
+  text-decoration: none;
+}
+
+/* Remove hover animation */
+.about-button:hover {
+  background: #1684d8;
+  color: #fff;
+  transform: none;
+}
+
+/* Remove button arrow */
+.about-arrow {
+  display: none;
+}
+
+/* =========================================
+   RIGHT IMAGE AREA
+========================================= */
+
+.about-visual {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 650px;
+}
+
+
+/* MAIN IMAGE FRAME */
+
+.about-image-frame {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  width: 88%;
+  height: 620px;
+
+  overflow: hidden;
+
+  border-radius: 28px;
+
+  background: #ddd;
+}
+
+
+/* IMAGE OVERLAY */
+
+.about-image-frame::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.02),
+      transparent 45%,
+      rgba(0, 0, 0, 0.10)
+    );
+}
+
+
+/* DOCTOR IMAGE */
+
+.about-image-frame img {
+  width: 100%;
+  height: 110%;
+
+  display: block;
+
+  object-fit: cover;
+
+  object-position: center top;
+
+  transition: transform 0.15s linear;
+}
+
+
+/* =========================================
+   EXPERIENCE CARD
+========================================= */
+
+.about-experience {
+  position: absolute;
+
+  left: 0;
+  bottom: 45px;
+
+  width: 190px;
+  height: 205px;
+
+  padding: 24px;
+
+  border-radius: 20px;
+
+  background: #111;
+
+  color: #fff;
+
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.18);
+
+  z-index: 3;
+}
+
+
+/* EXPERIENCE TOP */
+
+.experience-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  color: #888;
+
+  font-family: sans-serif;
+
+  font-size: 13px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+
+/* STAR */
+
+.experience-star {
+  color: #16b8ce;
+
+  font-size: 20px;
+}
+
+
+/* 15+ */
+
+.about-experience strong {
+  display: block;
+
+  margin-top: 28px;
+
+  color: #fff;
+
+  font-family: sans-serif;
+
+  font-size: 58px;
+
+  font-weight: 400;
+
+  line-height: 0.9;
+}
+
+
+/* EXPERIENCE TEXT */
+
+.about-experience p {
+  margin: 12px 0 0;
+
+  color: #999;
+
+  font-family: sans-serif;
+
+  font-size: 15px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================
+   FLOATING LABEL
+========================================= */
+
+.about-floating-label {
+  position: absolute;
+
+  right: 15px;
+  bottom: 8px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 10px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  border-radius: 50px;
+
+  background: rgba(15, 15, 15, 0.78);
+
+  color: #fff;
+
+  font-family: sans-serif;
+
+  font-size: 15px;
+
+  backdrop-filter: blur(12px);
+
+  z-index: 4;
+}
+
+
+/* LABEL DOT */
+
+.about-floating-label span {
+  width: 6px;
+  height: 6px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #16b8ce;
+
+  box-shadow:
+    0 0 12px #16b8ce;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+
+  .about-section {
+    padding: 110px 30px;
+  }
+
+
+  .about-heading {
+    margin-bottom: 65px;
+  }
+
+
+  .about-heading h2 {
+    font-size: clamp(50px, 7vw, 72px);
+
+    letter-spacing: -3px;
+  }
+
+
+  .about-container {
+    grid-template-columns: 1fr;
+
+    gap: 70px;
+  }
+
+
+  .about-content {
+    max-width: 750px;
+  }
+
+
+  .about-description {
+    max-width: 650px;
+  }
+
+
+  .about-visual {
+    min-height: 600px;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    width: 100%;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+  .about-section {
+    padding: 80px 18px;
+  }
+
+
+  .about-heading {
+    margin-bottom: 55px;
+  }
+
+
+  .about-heading .about-eyebrow {
+    margin-bottom: 18px;
+
+    font-size: 15px;
+
+    letter-spacing: 2.5px;
+  }
+
+
+  .about-heading h2 {
+    font-size: 48px;
+
+    line-height: 1;
+
+    letter-spacing: -2px;
+  }
+
+
+  .about-container {
+    gap: 55px;
+  }
+
+
+  .about-description {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+
+  .about-highlight {
+    gap: 15px;
+
+    padding: 18px 0;
+  }
+
+
+  .highlight-number {
+    font-size: 14px;
+  }
+
+
+  .about-highlight h4 {
+    font-size: 19px;
+  }
+
+
+  .about-highlight p {
+    font-size: 14px;
+  }
+
+
+  .about-button {
+    font-size: 12px;
+  }
+
+
+  /* IMAGE */
+
+  .about-visual {
+    min-height: 500px;
+  }
+
+
+  .about-image-frame {
+    width: 88%;
+
+    height: 460px;
+
+    border-radius: 24px;
+  }
+
+
+  .about-image-frame img {
+    object-position: center top;
+  }
+
+
+  /* EXPERIENCE CARD */
+
+  .about-experience {
+    width: 150px;
+
+    height: 165px;
+
+    bottom: 25px;
+
+    padding: 18px;
+
+    border-radius: 18px;
+  }
+
+
+  .experience-top {
+    font-size: 11px;
+  }
+
+
+  .experience-star {
+    font-size: 17px;
+  }
+
+
+  .about-experience strong {
+    margin-top: 20px;
+
+    font-size: 45px;
+  }
+
+
+  .about-experience p {
+    font-size: 13px;
+  }
+
+
+  /* FLOATING LABEL */
+
+  .about-floating-label {
+    right: 0;
+
+    bottom: 0;
+
+    font-size: 10px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+  .about-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+
+  .about-heading h2 {
+    font-size: 43px;
+
+    letter-spacing: -1.5px;
+  }
+
+
+  .about-heading .about-eyebrow {
+    font-size: 14px;
+  }
+
+
+  .about-image-frame {
+    height: 430px;
+  }
+}
